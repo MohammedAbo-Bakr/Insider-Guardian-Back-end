@@ -1,0 +1,24 @@
+# InsiderGuardian – Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Django
+Django==5.0.6
+
+# Django REST Framework
+djangorestframework==3.15.2
+
+# JWT Authentication
+djangorestframework-simplejwt==5.3.1
+
+# Django Channels (WebSocket support) — no Redis needed
+channels==4.1.0
+daphne==4.1.2                    # ASGI server (replaces gunicorn for WebSocket support)
+
+# CORS headers (for React frontend)
+django-cors-headers==4.4.0
+
+# Filtering support for DRF
+django-filter==24.2
+
+# Utilities
+python-decouple==3.8             # For reading .env variables (optional but recommended)
